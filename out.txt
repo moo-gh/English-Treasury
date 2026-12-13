@@ -1,0 +1,16 @@
+=== tcp check 88.99.18.179:1822 ===
+bash: connect: Connection refused
+bash: line 1: /dev/tcp/88.99.18.179/1822: Connection refused
+tcp_rc=1
+=== tcp check 88.99.18.179:8899 ===
+tcp_rc=0
+=== ssh 1822 ===
+ssh: connect to host 88.99.18.179 port 1822: Connection refused
+ssh_rc=255
+=== ssh 8899 ===
+Warning: Permanently added '[88.99.18.179]:8899' (ED25519) to the list of known hosts.
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+root@88.99.18.179: Permission denied (publickey,gssapi-keyex,gssapi-with-mic,password).
+ssh2_rc=255
